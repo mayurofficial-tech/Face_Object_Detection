@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/viewfinder_header.svg" alt="CV_PR3: Classical Image Processing to Face and Object Detection" width="100%" />
+  <img src="assets/viewfinder_header.svg" alt="CV_PR2: Classical Image Processing to Face and Object Detection" width="100%" />
 </p>
 
 <p align="center">
-  <a href="PASTE_YOUR_VIDEO_LINK_HERE"><b>🎥 &nbsp;WATCH WALKTHROUGH (5–10 min)</b></a>
+  <a href="https://drive.google.com/file/d/1RQTl8Xywk23CuRshDpL5UMHZ3iJk4MNc/view?usp=drive_link"><b>🎥 &nbsp;WATCH WALKTHROUGH (5–10 min)</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="CV_PR3.html"><b>📄 &nbsp;OPEN HTML REPORT</b></a>
+  <a href="CV_PR2.html"><b>📄 &nbsp;OPEN HTML REPORT</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="CV_PR3.ipynb"><b>📓 &nbsp;NOTEBOOK</b></a>
+  <a href="CV_PR2.ipynb"><b>📓 &nbsp;NOTEBOOK</b></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│  PROJECT     CV_PR3                                          │
+│  PROJECT     CV_PR2                                          │
 │  SUBJECT     Deep Learning                                   │
 │  INSTITUTE   Red & White Skill Education                     │
 │  AUTHOR      Mayur Makwana  (GRID: YOUR_GRID_ID)             │
@@ -60,7 +60,7 @@ A small computer-vision pipeline built with **OpenCV 5.0** and **Ultralytics YOL
 | Item | Source |
 |---|---|
 | `lena.jpg`, `baboon.jpg`, `fruits.jpg`, `messi5.jpg` | [OpenCV sample data](https://github.com/opencv/opencv/tree/master/samples/data) (BSD-3-Clause) |
-| `Dog.jpg`, `Bottle.png`, `group.png`, `side_face.png`, `room.jpg`, `sunglasses.jpg` | WRITE THE SOURCE OF EACH PHOTO HERE (own photo / link) |
+| `Dog.jpg`, `Bottle.png`, `group.png`, `side_face.png`, `room.jpg`, `sunglasses.jpg`, `sunglasse_fases.jpg` | WRITE THE SOURCE OF EACH PHOTO HERE (own photo / link) |
 | `objects.jpg` | Generated with `cv2.circle` and `cv2.rectangle` (solid-colour objects on a white background) |
 | YuNet face detector (`face_detection_yunet_2026may.onnx`) | [OpenCV Zoo](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) |
 | YOLOv8n (`yolov8n.pt`) | [Ultralytics](https://github.com/ultralytics/ultralytics), trained on COCO (80 classes), AGPL-3.0 |
@@ -80,20 +80,37 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open `CV_PR3.ipynb` and run **Kernel → Restart & Run All**. The webcam cells stop on their own after a fixed number of frames, or earlier when you press `q`.
+Open `CV_PR2.ipynb` and run **Kernel → Restart & Run All**. The webcam cells stop on their own after a fixed number of frames, or earlier when you press `q`.
 
 **Folder layout**
 
 ```text
-📷 CV_PR3/
- ├─ 📓 CV_PR3.ipynb
- ├─ 📄 CV_PR3.html
- ├─ 📄 requirements.txt
- ├─ 📁 assets/        viewfinder_header.svg
+📷 repository/
+ ├─ 📁 assets/                    viewfinder_header.svg (README header)
  ├─ 📁 data/
- │   ├─ 📁 images/    test images
- │   └─ 📁 models/    yolov8n.pt and the YuNet .onnx file
- └─ 📁 plots/         all figures used below
+ │   ├─ 📁 images/                test images
+ │   │   ├─ baboon.jpg
+ │   │   ├─ Bottle.png
+ │   │   ├─ Dog.jpg
+ │   │   ├─ fruits.jpg
+ │   │   ├─ group.png
+ │   │   ├─ lena.jpg
+ │   │   ├─ messi5.jpg
+ │   │   ├─ objects.jpg
+ │   │   ├─ room.jpg
+ │   │   ├─ side_face.png
+ │   │   ├─ sunglasse_fases.jpg
+ │   │   └─ sunglasses.jpg
+ │   └─ 📁 models/
+ │       ├─ face_detection_yunet_2026may.onnx
+ │       └─ yolov8n.pt
+ ├─ 📁 plots/                     all figures used below
+ ├─ 📄 .gitignore
+ ├─ 📄 CV_PR2.html                HTML export of the notebook
+ ├─ 📓 CV_PR2.ipynb               main notebook
+ ├─ 🖼️ morphology_ops.png
+ ├─ 📄 readme.md
+ └─ 📄 requirements.txt
 ```
 
 ---
@@ -284,5 +301,5 @@ OpenCV sample data: **BSD-3-Clause**. Ultralytics YOLOv8: **AGPL-3.0** (pretrain
 
 <p align="center">
   <b>✍️ Mayur Makwana</b> · GRID: YOUR_GRID_ID<br>
-  <sub>CV_PR3 · Deep Learning · Red &amp; White Skill Education</sub>
+  <sub>CV_PR2 · Deep Learning · Red &amp; White Skill Education</sub>
 </p>
