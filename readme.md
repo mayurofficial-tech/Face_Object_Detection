@@ -27,7 +27,7 @@
 │  PROJECT     CV_PR2                                          │
 │  SUBJECT     Deep Learning                                   │
 │  INSTITUTE   Red & White Skill Education                     │
-│  AUTHOR      Mayur Makwana  (GRID: YOUR_GRID_ID)             │
+│  AUTHOR      Mayur Makwana  (GRID: 11391)             │
 │  STACK       OpenCV 5.0 + Ultralytics YOLOv8                 │
 │  DETECTORS   YuNet (faces) · YOLOv8n (objects)               │
 │  COMBINED    ~21.7 FPS on 100 benchmark frames               │
@@ -300,6 +300,6 @@ OpenCV sample data: **BSD-3-Clause**. Ultralytics YOLOv8: **AGPL-3.0** (pretrain
 ---
 
 <p align="center">
-  <b>✍️ Mayur Makwana</b> · GRID: YOUR_GRID_ID<br>
+  <b>✍️ Mayur Makwana</b> · GRID: 11391<br>
   <sub>CV_PR2 · Deep Learning · Red &amp; White Skill Education</sub>
 </p>
