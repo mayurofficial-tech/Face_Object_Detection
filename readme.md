@@ -153,7 +153,7 @@ Open `CV_PR2.ipynb` and run **Kernel → Restart & Run All**. The webcam cells s
   <sub><b>Two source masks</b> and the AND, OR, XOR and NOT results</sub>
 </td>
 <td width="50%" align="center">
-  <img src="plots/masked_overlay.png" alt="Masked overlay" /><br>
+  <img src="plots/marked_overlay.png" alt="Masked overlay" /><br>
   <sub><b>Circular ROI extraction</b> and a watermark added with <code>bitwise_or</code></sub>
 </td>
 </tr>
