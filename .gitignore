@@ -1,0 +1,15 @@
+# virtual environment
+venv/
+.venv/
+env/
+
+# Python aur Jupyter ka kachra
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# bhaari files (README me link hai)
+*.mp4
+*.mov
+*.pt
+*.onnx
